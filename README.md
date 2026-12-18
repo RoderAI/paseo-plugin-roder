@@ -14,13 +14,19 @@ Standalone [Paseo](https://paseo.sh) server plugin that registers [Roder](https:
 
 ## Install in Paseo
 
-Install directly from GitHub:
+Install the reviewed plugin from the [Paseo plugin registry](https://paseo.sh/plugins):
+
+```sh
+paseo plugin add roderai/roder
+```
+
+Or paste `roderai/roder` into **Settings -> Plugins -> Plugin source** and select **Install plugin**.
+
+To install directly from GitHub instead (for example, to target a specific branch, tag, or commit with `--ref`):
 
 ```sh
 paseo plugin add git:RoderAI/paseo-plugin-roder
 ```
-
-Or paste `git:RoderAI/paseo-plugin-roder` into **Settings -> Plugins -> Plugin source** and select **Install plugin**.
 
 If `roder` is not on your daemon's `PATH`, set `agents.providers.roder.command` in `~/.paseo/config.json`:
 
