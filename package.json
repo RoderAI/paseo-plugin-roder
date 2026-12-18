@@ -1,0 +1,36 @@
+{
+  "name": "@roderai/paseo-plugin-roder",
+  "version": "0.1.0",
+  "description": "Run local Roder coding-agent sessions in Paseo over ACP.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RoderAI/paseo-plugin-roder.git"
+  },
+  "homepage": "https://github.com/RoderAI/paseo-plugin-roder#readme",
+  "bugs": {
+    "url": "https://github.com/RoderAI/paseo-plugin-roder/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "icon.svg",
+    "assets/",
+    "index.server.ts",
+    "server/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.21.6",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.3"
+  }
+}

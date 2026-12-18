@@ -1,0 +1,16 @@
+{
+  "id": "roder",
+  "name": "Roder",
+  "description": "Run local Roder coding-agent sessions in Paseo over ACP.",
+  "icon": "assets/icon.png",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.21.0"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "Roder",
+      "description": "通过 ACP 在 Paseo 中运行本地 Roder 编程 Agent。"
+    }
+  }
+}
